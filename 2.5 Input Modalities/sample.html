@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>2.5 Input Modalities - Code Samples</title>
+    <style>
+        .target {
+            min-width: 44px;
+            min-height: 44px;
+            padding: 10px;
+            margin: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>2.5 Input Modalities</h1>
+
+    <section>
+        <h2>1. Target Size</h2>
+        <p>Ensure buttons are at least 44x44px for high accessibility (AAA) or 24x24px (AA).</p>
+        <button class="target">Accessible Button</button>
+    </section>
+
+    <section>
+        <h2>2. Pointer Cancellation</h2>
+        <p>Action triggers on click (up-event), allowing the user to move the pointer away if they changed their mind
+            after pressing down.</p>
+        <button onclick="alert('Action Confirmed!')">Click Me (Standard)</button>
+    </section>
+
+    <section>
+        <h2>3. Label in Name</h2>
+        <!-- Visual label matches the accessible name -->
+        <button aria-label="Submit Form">Submit</button>
+    </section>
+</body>
+
+</html>

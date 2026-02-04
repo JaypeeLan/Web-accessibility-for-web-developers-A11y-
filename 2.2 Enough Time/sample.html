@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>2.2 Enough Time - Code Samples</title>
+</head>
+
+<body>
+    <h1>2.2 Enough Time</h1>
+
+    <section>
+        <h2>1. Session Timeout Warning</h2>
+        <p>Warn the user and allow extension.</p>
+        <div id="timeout-warning" style="display:none; background: #ffffcc; border: 1px solid #333; padding: 10px;">
+            Your session will expire in 1 minute.
+            <button onclick="extendSession()">Extend Session</button>
+        </div>
+    </section>
+
+    <section>
+        <h2>2. Auto-updating Content</h2>
+        <p>Provide a way to pause updates.</p>
+        <div id="news-ticker">Latest News... [Updating]</div>
+        <button onclick="toggleTicker()">Pause Ticker</button>
+    </section>
+
+    <script>
+        function extendSession() {
+            alert('Session Extended!');
+            document.getElementById('timeout-warning').style.display = 'none';
+        }
+        function toggleTicker() {
+            alert('Ticker Paused');
+        }
+    </script>
+</body>
+
+</html>

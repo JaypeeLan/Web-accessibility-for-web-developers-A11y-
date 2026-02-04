@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>2.3 Seizures and Physical Reactions - Code Samples</title>
+</head>
+
+<body>
+    <h1>2.3 Seizures and Physical Reactions</h1>
+
+    <section>
+        <h2>1. Disabling Animations</h2>
+        <p>Use <code>prefers-reduced-motion</code> in CSS.</p>
+        <style>
+            .animated-box {
+                width: 100px;
+                height: 100px;
+                background: blue;
+                animation: pulse 2s infinite;
+            }
+
+            @keyframes pulse {
+                0% {
+                    transform: scale(1);
+                }
+
+                50% {
+                    transform: scale(1.1);
+                }
+
+                100% {
+                    transform: scale(1);
+                }
+            }
+
+            @media (prefers-reduced-motion: reduce) {
+                .animated-box {
+                    animation: none;
+                }
+            }
+        </style>
+        <div class="animated-box"></div>
+    </section>
+</body>
+
+</html>

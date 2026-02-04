@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>1.1 Text Alternatives - Code Samples</title>
+</head>
+
+<body>
+    <h1>1.1 Text Alternatives</h1>
+
+    <section>
+        <h2>1. Informative Image</h2>
+        <p>An image that conveys information should have a descriptive alt attribute.</p>
+        <img src="https://via.placeholder.com/150" alt="A green checkmark indicating success">
+    </section>
+
+    <section>
+        <h2>2. Decorative Image</h2>
+        <p>Decorative images should have an empty alt attribute so screen readers skip them.</p>
+        <img src="https://via.placeholder.com/150" alt="">
+    </section>
+
+    <section>
+        <h2>3. Image Link</h2>
+        <p>The alt text for an image within a link should describe the link's destination.</p>
+        <a href="https://www.w3.org/WAI/">
+            <img src="https://via.placeholder.com/50" alt="W3C Web Accessibility Initiative Home">
+        </a>
+    </section>
+
+    <section>
+        <h2>4. Using aria-labelledby</h2>
+        <p id="desc1">A beautiful sunset over the mountains of Switzerland.</p>
+        <img src="https://via.placeholder.com/300" aria-labelledby="desc1">
+    </section>
+</body>
+
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>1.2 Time-based Media - Code Samples</title>
+</head>
+
+<body>
+    <h1>1.2 Time-based Media</h1>
+
+    <section>
+        <h2>1. Video with Captions</h2>
+        <p>Use the <code>&lt;track&gt;</code> element to provide captions.</p>
+        <video controls width="400">
+            <source src="example.mp4" type="video/mp4">
+            <track src="captions_en.vtt" kind="captions" srclang="en" label="English" default>
+            Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <section>
+        <h2>2. Audio with Transcript</h2>
+        <audio controls>
+            <source src="example.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+        <p><a href="transcript.html">View Audio Transcript (Text Version)</a></p>
+    </section>
+</body>
+
+</html>

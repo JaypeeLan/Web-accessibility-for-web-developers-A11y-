@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>4.1 Compatible - Code Samples</title>
+</head>
+
+<body>
+    <h1>4.1 Compatible</h1>
+
+    <section>
+        <h2>1. Name, Role, Value</h2>
+        <p>Ensure assistive technologies know what a component is and its state.</p>
+        <button aria-pressed="false"
+            onclick="this.setAttribute('aria-pressed', this.getAttribute('aria-pressed') === 'false' ? 'true' : 'false')">
+            Toggle Button
+        </button>
+    </section>
+
+    <section>
+        <h2>2. Status Messages (Live Region)</h2>
+        <p>Using <code>role="status"</code> allows screen readers to announce changes without focus.</p>
+        <div role="status" id="cart-notification"></div>
+        <button onclick="document.getElementById('cart-notification').innerText = 'Item added to cart!'">
+            Add to Cart
+        </button>
+    </section>
+</body>
+
+</html>

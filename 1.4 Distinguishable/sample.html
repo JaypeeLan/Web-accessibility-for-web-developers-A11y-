@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>1.4 Distinguishable - Code Samples</title>
+    <style>
+        .high-contrast {
+            color: #000;
+            background-color: #fff;
+            padding: 10px;
+        }
+
+        .popover {
+            display: none;
+            position: absolute;
+            background: #eee;
+            border: 1px solid #333;
+            padding: 10px;
+        }
+
+        .trigger:hover+.popover,
+        .trigger:focus+.popover {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>1.4 Distinguishable</h1>
+
+    <section>
+        <h2>1. Contrast Ratio</h2>
+        <div class="high-contrast">
+            This text has a high contrast ratio against the background.
+        </div>
+    </section>
+
+    <section>
+        <h2>2. Content on Hover/Focus</h2>
+        <p>Hover over or focus on the link below. Press ESC to dismiss (requires JS implementation).</p>
+        <a href="#" class="trigger">Hover me</a>
+        <div class="popover" id="popover1">I am a popover!</div>
+    </section>
+
+    <script>
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') {
+                document.getElementById('popover1').style.display = 'none';
+            }
+        });
+    </script>
+</body>
+
+</html>

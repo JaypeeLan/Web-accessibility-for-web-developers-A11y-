@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>3.2 Predictable - Code Samples</title>
+</head>
+
+<body>
+    <h1>3.2 Predictable</h1>
+
+    <header>
+        <nav aria-label="Main">
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/services">Services</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <h2>1. Change of Context</h2>
+        <p>Bad: Auto-submitting on dropdown change without warning.</p>
+        <select onchange="console.log('Context changed without warning!')">
+            <option>Select Option</option>
+            <option>Option 1</option>
+        </select>
+
+        <p>Good: Providing a submit button or warning.</p>
+        <form action="/submit">
+            <select name="choice">
+                <option>Option 1</option>
+            </select>
+            <button type="submit">Update View</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>2. External Links</h2>
+        <a href="https://example.com" target="_blank" aria-label="Example site (opens in new tab)">
+            Example Site
+            <svg width="12" height="12" aria-hidden="true" /><!-- External link icon -->
+        </a>
+    </section>
+</body>
+
+</html>
